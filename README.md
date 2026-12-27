@@ -82,9 +82,11 @@ Selected scripts are shared to demonstrate aspects of the game's implementation 
 
 ## Demo
 
-A playable Windows build will be made available through the GitHub Releases section.
+A playable Windows build is available in
+the [GitHub Releases](../../releases) section.
 
-The demo allows visitors to experience the gameplay without requiring access to the complete development project.
+Download the latest release, extract the ZIP file,
+and run `BeyondPurgatory.exe`.
 
 ## My Contribution
 
